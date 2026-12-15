@@ -19,7 +19,7 @@ README slouží hlavně jako rozcestník k nejdůležitějším repozitářům.
 
 ### Embedded a MCU
 
-- [arm-kit](https://github.com/spsehavirov/arm-kit) - projekt pro základy programování MCU přes registry, používaný hlavně ve 3. ročníku
+- [arm-kit](https://github.com/spsehavirov/ARM-kit-F411) - projekt pro základy programování MCU přes registry, používaný hlavně ve 3. ročníku
 - [stm32kit](https://github.com/spsehavirov/stm32kit) - navazující rozšíření `arm-kit` pro práci se STM32 přes vrstvu `io_*()` a knihovny pro jednotlivé periferie
 - [stm32kit-docs](https://github.com/spsehavirov/stm32kit-docs) - dokumentace ke školnímu STM32 kitu
 - [haw-mcu-schematics](https://github.com/spsehavirov/haw-mcu-schematics) - schémata a blokové náčrtky k mikroprocesorům, architekturám a souvisejícím tématům
